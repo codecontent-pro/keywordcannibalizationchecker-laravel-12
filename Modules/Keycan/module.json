@@ -1,0 +1,11 @@
+{
+    "name": "Keycan",
+    "alias": "keycan",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Keycan\\Providers\\KeycanServiceProvider"
+    ],
+    "files": []
+}
