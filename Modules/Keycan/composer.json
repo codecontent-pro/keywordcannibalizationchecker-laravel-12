@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/keycan",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Keycan\\": "app/",
+            "Modules\\Keycan\\Database\\Factories\\": "database/factories/",
+            "Modules\\Keycan\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Keycan\\Tests\\": "tests/"
+        }
+    }
+}
