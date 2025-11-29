@@ -98,6 +98,28 @@ defineProps<{
                     />
                     Log in
                 </Button>
+
+                <button
+                    onclick="window.location.href='/auth/google'"
+                    class="w-full flex items-center justify-center gap-3 px-4 py-3 
+                        border border-gray-300 dark:border-gray-700 
+                        rounded-xl shadow-sm 
+                        hover:bg-gray-100 dark:hover:bg-gray-800 
+                        active:bg-gray-200 dark:active:bg-gray-700
+                        transition-all duration-200 
+                        text-gray-700 dark:text-gray-200
+                        font-medium text-sm"
+                >
+                    <svg class="h-5 w-5" viewBox="0 0 24 24">
+                        <path fill="#EA4335" d="M12 10.2v3.6h5.1c-.2 1.2-.9 2.6-2.1 3.5l3.4 2.7c2-1.8 3.2-4.5 3.2-7.6 0-.7-.1-1.4-.2-2H12z"></path>
+                        <path fill="#34A853" d="M6.5 14.3c-.3-.9-.5-1.9-.5-2.8s.2-1.9.5-2.8L3 5.9A11.9 11.9 0 0 0 0 11.5c0 1.9.4 3.7 1.2 5.4l5.3-2.6z"></path>
+                        <path fill="#FBBC05" d="M12 4.7c1.4 0 2.6.5 3.6 1.4l2.7-2.7A11.8 11.8 0 0 0 12 .5C7.3.5 3.3 3.2 1.2 7.2l5.3 2.6C7.3 6.6 9.4 4.7 12 4.7z"></path>
+                        <path fill="#4285F4" d="M12 23.5c3 0 5.5-1 7.3-2.7l-3.4-2.7c-1 .7-2.3 1.2-3.9 1.2-2.5 0-4.7-1.8-5.5-4.2L1.2 16.9A11.9 11.9 0 0 0 12 23.5z"></path>
+                    </svg>
+
+                    Continue with Google
+                </button>
+
             </div>
 
             <div class="text-center text-sm text-muted-foreground">
