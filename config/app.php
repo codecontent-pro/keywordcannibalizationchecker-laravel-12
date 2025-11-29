@@ -123,4 +123,12 @@ return [
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
 
+    /**
+     * ----------------------------------------------------------
+     * Subscription provider selector
+     * ----------------------------------------------------------
+     * 
+     */
+    'subscription_driver' => env('SUBSCRIPTION_DRIVER', 'stripe'),
+
 ];
