@@ -8,7 +8,7 @@ import TeamController from "@/actions/App/Http/Controllers/TeamController";
 import BusinessController from '@/actions/App/Http/Controllers/BusinessController';
 import { type NavItem } from '@/types';
 import { Link } from '@inertiajs/vue3';
-import { BookOpen, Folder, LayoutGrid, Users, BriefcaseBusiness, Building2, ShieldHalf } from 'lucide-vue-next';
+import { BookOpen, CalendarRange, Folder, LayoutGrid, Users, BriefcaseBusiness, Building2, ShieldHalf,ChartNoAxesCombined,GitPullRequestArrow } from 'lucide-vue-next';
 import AppLogo from './AppLogo.vue';
 
 const mainNavItems: NavItem[] = [
@@ -16,6 +16,16 @@ const mainNavItems: NavItem[] = [
         title: 'Dashboard',
         href: dashboard(),
         icon: LayoutGrid,
+    },
+    {
+        title: 'Cannibalization Trends',
+        href: dashboard(),
+        icon: ChartNoAxesCombined,
+    },
+    {
+        title: 'Cannibalized Queries',
+        href: dashboard(),
+        icon: GitPullRequestArrow,
     },
     {
         title: 'Business',     
@@ -44,15 +54,10 @@ const mainNavItems: NavItem[] = [
 
 const footerNavItems: NavItem[] = [
     {
-        title: 'Github Repo',
+        title: 'Expert Consultation',
         href: 'https://github.com/laravel/vue-starter-kit',
-        icon: Folder,
-    },
-    {
-        title: 'Documentation',
-        href: 'https://laravel.com/docs/starter-kits#vue',
-        icon: BookOpen,
-    },
+        icon: CalendarRange,
+    }
 ];
 
 </script>

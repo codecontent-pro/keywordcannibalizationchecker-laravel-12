@@ -2,7 +2,7 @@
 import AppLayout from '@/layouts/AppLayout.vue';
 import { dashboard } from '@/routes';
 import { type BreadcrumbItem } from '@/types';
-import { Head } from '@inertiajs/vue3';
+import { Head, Link } from '@inertiajs/vue3';
 import PlaceholderPattern from '../../../../../../resources/js/components/PlaceholderPattern.vue';
 import SiteList from '../../components/SiteList.vue';
 
@@ -37,27 +37,34 @@ const sites = () => {
         </div>
         <div v-else>
             <div class="flex h-full flex-1 flex-col gap-4 overflow-x-auto rounded-xl p-4">
+                <div class="py-4">
+                    <h1 class="text-4xl text-bold">List of Sites</h1>
+                </div>
                 <div class="grid auto-rows-min gap-4 md:grid-cols-3">
                     <div
-                        class="relative aspect-video overflow-hidden rounded-xl border border-sidebar-border/70 dark:border-sidebar-border"
+                        v-for="site in props.sites" :key="site.id"
+                        class="border rounded-2xl p-4"
                     >
-                        <PlaceholderPattern />
-                    </div>
-                    <div
-                        class="relative aspect-video overflow-hidden rounded-xl border border-sidebar-border/70 dark:border-sidebar-border"
-                    >
-                        <PlaceholderPattern />
-                    </div>
-                    <div
-                        class="relative aspect-video overflow-hidden rounded-xl border border-sidebar-border/70 dark:border-sidebar-border"
-                    >
-                        <PlaceholderPattern />
+                        <Link :href="`/search-console/${encodeURIComponent(site.siteUrl)}/keywords`">
+                            <div>
+                                {{ site.siteUrl }}
+                            </div>
+                            <div>
+                                {{ site.permissionLevel }}
+                            </div>
+                        </Link>
                     </div>
                 </div>
                 <div
                     class="relative min-h-[100vh] flex-1 rounded-xl border border-sidebar-border/70 md:min-h-min dark:border-sidebar-border"
                 >
                     <PlaceholderPattern />
+                        sdfsdfsdfsdf
+
+                    <!-- <div class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base">
+                        <PlaceholderPattern />
+                    </div> -->
+
                 </div>
             </div>
         </div>
